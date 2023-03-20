@@ -7,6 +7,7 @@
 ![tip1a](https://user-images.githubusercontent.com/42378063/226226678-8700bec4-19e5-41e0-90d9-b58f9a651d6e.jpg)
 ![tip1b](https://user-images.githubusercontent.com/42378063/226226679-37ff3193-b48b-44a9-8c5c-60bb6822bf26.jpg)
 
+## Adding More Mass Objects and Using Density
 * Add objects for the character to interact with by preparing them just as you did with setting up the character mass objects, (giving them mass properties, setting volume and origins). Add them to the 'Mass Object Collection'. Set them as 'active' or 'inactive' depending on if you want them to effect the entire center of mass. Remember that you can change the density of mass objects. Here the character is holding a hammer, with the hammerhead set as a higher density. This gives it more weight when calculating the center of mass.
 
 ![tip2](https://user-images.githubusercontent.com/42378063/226227259-e608747c-3576-49ca-aa56-76cac1fed42e.jpg)
