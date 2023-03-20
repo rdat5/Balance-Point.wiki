@@ -1,4 +1,4 @@
-# Basic Workflow
+# Basic Center of Mass Setup
 
 ## Step 1
 1. Starting with a simple rigged character
