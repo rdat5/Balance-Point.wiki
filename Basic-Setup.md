@@ -4,7 +4,7 @@
 ![step01](https://user-images.githubusercontent.com/42378063/226225136-2a06945e-6c8f-4652-903b-b2d8d986acac.jpg)
 
 # Step 2 - Create Body Segments
-2. Create mesh objects approximating each segment of the body. Here, the character was sliced with the knife tool at the joints of the armature, and the cut parts were filled in to create manifold meshes. Another option is to use the Boolean modifier to split the segments up. Simpler objects will work as well, such as cylinders and capsules
+2. Create mesh objects approximating each segment of the body. Here, a copy of the character was sliced with the knife tool at the joints of the armature, and the cut parts were filled in to create manifold meshes. Another option is to use the Boolean modifier to split the segments up. Simpler objects will work as well, such as cylinders and capsules
 
 ![step02a](https://user-images.githubusercontent.com/42378063/226225157-dd5d711d-823f-4b24-8c25-7b0ca701c8a7.jpg)
 ![step02b](https://user-images.githubusercontent.com/42378063/226225159-56bc388b-6ddb-48d0-bca5-7127c1fd614c.jpg)
