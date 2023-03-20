@@ -55,7 +55,7 @@
 ![step09a](https://user-images.githubusercontent.com/42378063/226225532-149da3f2-b245-45a5-a420-e8b6215a86e8.jpg)
 ![step09b](https://user-images.githubusercontent.com/42378063/226225577-a51c715e-6b59-4da0-a103-2e5f6c745f17.jpg)
 
-## Step 10 - Setup complete
+# Step 10 - Setup complete
 
 10. Mass objects can now be hidden, and setup is complete
 
