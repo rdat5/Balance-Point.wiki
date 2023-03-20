@@ -1,7 +1,6 @@
-# Balance Point Add-on
 ![menu](https://user-images.githubusercontent.com/42378063/226217445-5ea1ec31-6a54-477e-b100-e193c7a95752.jpg)
 
-## Center of Mass Settings
+# Center of Mass Settings
 
 * **Mass Object Groups** - Contains all groups with their own center of mass markers
 
@@ -21,7 +20,7 @@
 
 * **Update On/Off** - Toggles showing the center of mass marker
 
-## Mass Properties
+# Mass Properties
 
 * **Mass Properties to Selected** - Adds _active_, _density_, and _volume_ custom properties to the selected mesh objects
 
