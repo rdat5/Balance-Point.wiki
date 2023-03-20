@@ -11,6 +11,8 @@
 
         * **Floor Level** - Customize the floor level
 
+    * **Add/Remove Mass Object Group** - Adds a new group with its own center of mass. 'Remove' deletes the last group added.
+
     * **CoM Marker Scale** - Size of the center of mass marker
 
     * **CoM Marker Pixel Width** - Thickness of the CoM marker lines
