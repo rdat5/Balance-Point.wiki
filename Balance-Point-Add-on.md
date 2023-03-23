@@ -1,10 +1,18 @@
-![menu](https://user-images.githubusercontent.com/42378063/226217445-5ea1ec31-6a54-477e-b100-e193c7a95752.jpg)
+![menu](https://user-images.githubusercontent.com/42378063/227085131-0fe60d7b-fc19-448c-a17b-6154b2e5815f.jpg)
 
 # Center of Mass Settings
 
+* **CoM Tracking Enabled** - Disables active tracking for groups centers of mass
+
 * **Mass Object Groups** - Contains all groups with their own center of mass markers
 
+    * **Visible** - If checked on, the group's center of mass marker will be drawn
+
     * **Mass Object Collection** - Collection containing all of the objects with mass properties that contribute to the center of mass
+
+    * **Color** - Customize the marker color of this specific group
+
+    * **CoM Marker Scale** - Customize the size of the center of mass marker
 
     * **Draw Line to Floor** - Draws a line from the center of mass to the floor level
 
@@ -12,13 +20,7 @@
 
 * **Add/Remove Mass Object Group** - Adds a new group with its own center of mass. 'Remove' deletes the last group added.
 
-* **CoM Marker Scale** - Size of the center of mass marker
-
-* **CoM Marker Pixel Width** - Thickness of the CoM marker lines
-
-* **CoM Marker Color** - Customize the color of the center of mass marker
-
-* **Update On/Off** - Toggles showing the center of mass marker
+* **Show/Hide Markers** - Toggles showing the center of mass marker
 
 # Mass Properties
 
