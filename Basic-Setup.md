@@ -48,11 +48,12 @@
 
 ![step08](https://user-images.githubusercontent.com/42378063/226225356-67b0a22c-55d4-41e6-81bb-b4b72dbff1fb.jpg)
 
-# Step 9 - Turn Update On
+# Step 9 - Show Markers
 
-9. Turn 'Update' on. The center of mass will be calculated from the mass objects in the collection and drawn on the viewport. Turn 'Update' off to stop drawing the center of mass
+9. Click 'Show Markers'. This will draw markers for the centers of mass for each mass group added on the viewport. 'Hide Markers' will hide them.
 
-![step09a](https://user-images.githubusercontent.com/42378063/226225532-149da3f2-b245-45a5-a420-e8b6215a86e8.jpg)
+![step09a](https://user-images.githubusercontent.com/42378063/227086476-7ed1c60e-9a6e-41e3-913c-721e40916e82.jpg)
+
 ![step09b](https://user-images.githubusercontent.com/42378063/226225577-a51c715e-6b59-4da0-a103-2e5f6c745f17.jpg)
 
 # Step 10 - Setup complete
