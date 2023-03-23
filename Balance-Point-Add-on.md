@@ -2,7 +2,7 @@
 
 # Center of Mass Settings
 
-* **CoM Tracking Enabled** - Disables active tracking for groups centers of mass
+* **CoM Tracking Enabled** - Enables/disables active tracking for groups centers of mass
 
 * **Mass Object Groups** - Contains all groups with their own center of mass markers
 
