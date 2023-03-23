@@ -1,6 +1,6 @@
 ![menu](https://user-images.githubusercontent.com/42378063/227085131-0fe60d7b-fc19-448c-a17b-6154b2e5815f.jpg)
 
-# Center of Mass Settings
+# Balance Point Settings
 
 * **CoM Tracking Enabled** - Enables/disables active tracking for groups centers of mass
 
