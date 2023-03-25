@@ -35,7 +35,7 @@
 
     * _volume_ - Used to calculate mass of the object. Can be calculated with 'Calculate volume of selected'.
 
-* **Density** - Sets the input value as density of selected objects
+* **Density** - Sets the input value as density of selected objects. Units are in grams per cubic centimeter
 
 * **Calculate Volume of Selected** - Gets the volume of the selected object and sets it in its mass property in cubic centimeters.
 
