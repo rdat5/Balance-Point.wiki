@@ -1,3 +1,5 @@
+_Note:_ Some elements may look slightly different to the current version
+
 # Step 1 - Start
 1. Starting with a simple rigged character
 
@@ -48,11 +50,11 @@
 
 ![step08](https://user-images.githubusercontent.com/42378063/226225356-67b0a22c-55d4-41e6-81bb-b4b72dbff1fb.jpg)
 
-# Step 9 - Show Markers
+# Step 9 - Track Center of Mass, Show Markers
 
-9. Click 'Show Markers'. This will draw markers for the centers of mass for each mass group added on the viewport. 'Hide Markers' will hide them.
+9. Make sure 'CoM Tracking' is enabled to track the center of mass of collection you set in the previous step. Then enable 'CoM Drawing' to draw the center of mass markers on the viewport.
 
-![step09a](https://user-images.githubusercontent.com/42378063/227086476-7ed1c60e-9a6e-41e3-913c-721e40916e82.jpg)
+![step09a](https://user-images.githubusercontent.com/42378063/227685404-97e1e3c8-b772-49be-85c1-fed11a8a681b.jpg)
 
 ![step09b](https://user-images.githubusercontent.com/42378063/226225577-a51c715e-6b59-4da0-a103-2e5f6c745f17.jpg)
 
