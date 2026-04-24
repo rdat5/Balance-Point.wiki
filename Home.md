@@ -1,5 +1,5 @@
-Welcome to the Balance-Point wiki!
+Welcome to the Balance Point wiki!
 
-Balance Point is an add-on for Blender made to make realistic character animation easier by visualizing the [center of mass](https://en.wikipedia.org/wiki/Center_of_mass) of one or multiple object groups.
+Balance Point is a Blender add-on for visualizing and working with [center of mass](https://en.wikipedia.org/wiki/Center_of_mass) in character animation.
 
-Select a topic on the sidebar to the right
+Select a topic on the sidebar to the right.
