@@ -4,7 +4,7 @@
 
 ## Step 1 - Initial Setup
 
-<img width="1447" height="761" alt="step1" src="https://github.com/user-attachments/assets/f9259fee-bb6e-4e16-9dd4-c66173eb721e" />
+<img width="1447" alt="step1" src="https://github.com/user-attachments/assets/f9259fee-bb6e-4e16-9dd4-c66173eb721e" />
 
 1. Add a new Mass Object Group by clicking the **+** button. 
 2. You can change the name of the Mass Object Group by double clicking its name in the list.
@@ -15,7 +15,7 @@
 
 ## Step 2 - Creating the Mass Objects
 
-<img width="1457" height="622" alt="step2" src="https://github.com/user-attachments/assets/7637809f-f6a9-4ec1-aee9-6c2814934f93" />
+<img width="1457" alt="step2" src="https://github.com/user-attachments/assets/7637809f-f6a9-4ec1-aee9-6c2814934f93" />
 
 Create discrete mesh objects segmented at the joints of the deformation bones of the character's rig to represent its volume. Make sure each mesh is non-manifold, have no inverted normals, and no self-intersecting parts. Each Mass Object should be inside the collection you set as the Mass Collection.
 
@@ -23,7 +23,7 @@ In this example, I created a duplicate of the character mesh and used booleans t
 
 ## Step 3 - Mass Property Editing
 
-<img width="1407" height="624" alt="step3" src="https://github.com/user-attachments/assets/a0dd78fd-8c03-45fd-96d3-5aa42131d3a2" />
+<img width="1407" alt="step3" src="https://github.com/user-attachments/assets/a0dd78fd-8c03-45fd-96d3-5aa42131d3a2" />
 
 1. Select all of the Mass Objects in the character's Mass Collection
 2. Click **Add** in Mass Properties to give the Mass Objects *density* and *volume* properties. These are used to calculate the mass of each Mass Object.
@@ -35,7 +35,7 @@ In this example, I created a duplicate of the character mesh and used booleans t
 
 ## Step 4 - Attach Mass Objects to the Armature
 
-<img width="629" height="545" alt="step4" src="https://github.com/user-attachments/assets/2c73fa3d-15ca-49b9-bf2d-dc00edd0bea4" />
+<img width="629"" alt="step4" src="https://github.com/user-attachments/assets/2c73fa3d-15ca-49b9-bf2d-dc00edd0bea4" />
 
 Set each **Mass Object** as the child of its corresponding deformation bone in the character's rig. 
 
@@ -50,7 +50,7 @@ To make the process easier, you can also set **Set Parent To Bone** as a Quick F
 
 ## Step 5 - Mass Objects Complete
 
-<img width="815" height="627" alt="step5" src="https://github.com/user-attachments/assets/ddcc430d-87e6-46f8-b7f8-3a3fc271bb77" />
+<img width="815" alt="step5" src="https://github.com/user-attachments/assets/ddcc430d-87e6-46f8-b7f8-3a3fc271bb77" />
 
 By now, each **Mass Object** should each:
 
@@ -61,7 +61,7 @@ By now, each **Mass Object** should each:
 
 ## Step 6 - Finish
 
-<img width="1243" height="624" alt="step6" src="https://github.com/user-attachments/assets/95c2d635-6945-4479-8aad-587776acb90d" />
+<img width="1243" alt="step6" src="https://github.com/user-attachments/assets/95c2d635-6945-4479-8aad-587776acb90d" />
 
 1. You can now enable center of mass drawing by clicking the visibility icon if it's not already enabled. 
 2. The calculated center of mass will show up on the viewport, as well as where the center of mass is on the floor (CoM Floor Marker) according to the floor setting.
