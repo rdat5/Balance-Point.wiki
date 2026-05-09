@@ -31,11 +31,11 @@ In this example, I created a duplicate of the character mesh and used booleans t
 4. Click **Origin to Center of Mass (Volume)** to set the origin of each of the Mass Objects to its respective center of mass.
 5. If you want to customize the density of particular **Mass Objects,** use **Set density of selected** and the **Density** setting to apply a custom density to the desired Mass Objects.
 
-*Note: The density of human body segments varies by the ratio of bone, muscle, fat, etc. in that segment. There are studies finding average density values for each body segment, but it varies on the character (A character with a lot of body fat vs a lot of muscle). Consider that fat tissue is less dense (~0.9 $g/cm^3$) than muscle tissue (~1.06 $g/cm^3$). Since this is all approximate anyway, you'll probably be fine with the default 1.0 for a good approximate density, but it's worth keeping in mind.*
+*Note: The density of human body segments varies by the ratio of bone, muscle, fat, etc. in that segment. There are studies finding average density values for each body segment, but it varies on the character (A character with a lot of body fat vs a lot of muscle). Consider that fat tissue is less dense (~0.9 g/cm^3) than muscle tissue (~1.06 g/cm^3). Since this is all approximate anyway, you'll probably be fine with the default 1.0 for a good approximate density, but it's worth keeping in mind.*
 
 ## Step 4 - Attach Mass Objects to the Armature
 
-<img width="629"" alt="step4" src="https://github.com/user-attachments/assets/2c73fa3d-15ca-49b9-bf2d-dc00edd0bea4" />
+<img width="629" alt="step4" src="https://github.com/user-attachments/assets/2c73fa3d-15ca-49b9-bf2d-dc00edd0bea4" />
 
 Set each **Mass Object** as the child of its corresponding deformation bone in the character's rig. 
 
