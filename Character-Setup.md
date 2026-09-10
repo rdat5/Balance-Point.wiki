@@ -1,6 +1,6 @@
 # Character Setup
 
-- Once you have you have your character modeled and rigged, you can set your character up to use Balance Point
+- Once you have your character modeled and rigged, you can set your character up to use Balance Point
 
 ## Step 1 - Initial Setup
 
