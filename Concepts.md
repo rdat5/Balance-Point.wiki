@@ -12,7 +12,7 @@ For a rigid object, the center of mass is fixed relative to the object, but for 
 
 <img width="414" alt="supportpoly1" src="https://github.com/user-attachments/assets/8b54e0e6-6ccb-4d9e-86d5-d3eed7327d15" />
 
-Consider the the **Support Polygon**, which is formed by the perimeter of the contact points of the character to the floor (usually the feet when standing). Here the support polygon has been drawn with the annotate tool to illustrate the concept.
+Consider the **Support Polygon**, which is formed by the perimeter of the contact points of the character to the floor (usually the feet when standing). Here the support polygon has been drawn with the annotate tool to illustrate the concept.
 
 For static poses, if the **CoM Floor Marker** (the CoM projected vertically onto the ground) stays within the **Support Polygon**, the character is balanced. If it falls outside the support polygon, the character would be unbalanced and topple toward the CoM and need to shift their weight to get back in balance.
 
