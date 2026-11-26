@@ -2,7 +2,7 @@
 
 ## Center of Mass
 
-The [center of mass](https://en.wikipedia.org/wiki/Center_of_mass) of a character is the point where the entire mass of an object can be assumed to be concentrated for the sake of applying certain physics, such as determining balance, or ballistics arcs for motions such as leaping.
+The [center of mass](https://en.wikipedia.org/wiki/Center_of_mass) of a character is the point where the entire mass of the character can be assumed to be concentrated for the sake of applying certain physics, such as determining balance, or ballistics arcs for motions such as leaping.
 
 <img width="527" alt="_com1" src="https://github.com/user-attachments/assets/933c300c-5cf5-4e62-bf6e-2b7ccf57c3cf" />
 
